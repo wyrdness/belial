@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/belial",
     "maintainers": [
       {
@@ -16,72 +16,136 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "belial",
     "name": "Belial",
-    "aliases": [],
-    "category": "|_DEMON_ANGEL_|",
-    "subcategory": "Unknown",
+    "aliases": [
+      { "name": "Beliyaʿal (בְּלִיַּעַל)", "language": "Biblical Hebrew", "meaning": "Worthlessness, wickedness; possibly 'without value'" },
+      { "name": "Beliar (Βελίαρ)", "language": "Koine Greek", "region": "New Testament and pseudepigrapha" },
+      { "name": "Angel of Darkness", "language": "English (Dead Sea Scrolls usage)", "region": "Qumran community" },
+      { "name": "Prince of Darkness", "language": "English" }
+    ],
+    "category": "DEMON_ANGEL",
+    "subcategory": "Major demon / personification of evil",
     "tags": [
-      "folklore",
-      "mythology"
+      "demon",
+      "biblical",
+      "dead-sea-scrolls",
+      "demonology",
+      "abrahamic",
+      "qumran",
+      "second-temple",
+      "satan-figure"
     ],
     "status": "documented",
     "description": {
-      "summary": "Belial (also Beliar) is a demon or personification of worthlessness and wickedness appearing in Jewish and Christian texts.",
-      "full": "Belial (also Beliar) is a demon or personification of worthlessness and wickedness appearing in Jewish and Christian texts. The name derives from Hebrew \\\"בְּלִיַּעַל\\\" (beli ya'al), meaning \\\"**without worth**\\\" or \\\"lawless.\\\" In the Hebrew Bible, \\\"belial\\\" often appears as a descriptor for wickedness, but later Jewish and Christian tradition personified Belial as a specific demon—one of the most powerful. In the **Dead Sea Scrolls**, Belial appears as leader of the forces of darkness opposing the Sons of Light. **2 Corinthians 6:15** asks \\\"What accord has Christ with Belial?\\\"—showing personification in New Testament era. Medieval demonology elevated Belial to one of the most powerful demons, sometimes **second only to Satan**, or even identified with Satan. The **Lesser Key of Solomon** lists him as the 68th demon, a mighty king. Belial represents **lawlessness, chaos, destruction, and worthlessness**—the opposite of divine order and value."
+      "summary": "A major figure of evil in Jewish, Christian and Western occult tradition. Originally a Hebrew Bible noun meaning 'worthlessness' or 'wickedness'; personified in Second Temple literature, especially the Dead Sea Scrolls, as the Angel of Darkness. Later named one of the four crown princes of Hell.",
+      "full": "Belial (בְּלִיַּעַל, Beliyaʿal) is a Hebrew term meaning 'worthlessness' or 'wickedness' that appears 27 times in the Hebrew Bible, most often in the phrases 'sons of Belial' (b'nei beliyaʿal) and 'man of Belial' to denote scoundrels and lawbreakers. In Second Temple Jewish literature — most prominently the Qumran Dead Sea Scrolls (c. 200 BCE – 70 CE) — Belial is fully personified as a demonic figure, the Angel of Darkness who leads the Sons of Darkness against the Sons of Light in the War Scroll (1QM). The Damascus Document speaks of the 'three nets of Belial' (fornication, wealth, and pollution of the sanctuary). The Christian New Testament uses the form Beliar (2 Cor 6:15) as a name for Satan or his counterpart. Late-medieval and early-modern grimoires (Pseudomonarchia Daemonum, 1577; Lesser Key of Solomon / Goetia, 17th c.) catalog Belial as a great king of Hell who commands legions of spirits. Anton LaVey's Satanic Bible (1969) names Belial one of the Four Crown Princes of Hell. The 15th-century Buch Belial / Book of Belial (Jacobus de Teramo, 1382) is the earliest extended literary work centered on him."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "From Biblical Hebrew בְּלִיַּעַל (Beliyaʿal). Most commonly analyzed as bĕlî ('without') + yaʿal ('worth' or 'use'), giving 'worthlessness' or 'wickedness'.",
+      "meaning": "Originally a common abstract noun for worthlessness or wickedness, used in formulae such as 'sons of Belial' for scoundrels. In Second Temple usage, the abstract becomes a personified demonic figure.",
+      "first_use": "Pre-exilic Hebrew Bible (e.g. Deut 13:13; Judges 19:22); fully personified in the Qumran Dead Sea Scrolls (c. 2nd century BCE)"
     }
   },
+
   "classification": {
     "taxonomy": {
-      "category": "|_DEMON_ANGEL_|",
-      "type": "Unknown",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "category": "DEMON_ANGEL",
+      "type": "Demon / fallen angel",
+      "subtype": "Prince / king of Hell",
+      "variant": "Judeo-Christian / Western esoteric"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "satan", "name": "Satan", "relationship": "related", "description": "In some traditions Belial is identified with Satan; in others he is a distinct major demon" },
+      { "id": "beelzebub", "name": "Beelzebub", "relationship": "similar", "description": "Other major demon-prince of biblical origin" },
+      { "id": "lucifer", "name": "Lucifer", "relationship": "similar", "description": "Other figure of major fallen-angel tradition" },
+      { "id": "asmodeus", "name": "Asmodeus", "relationship": "similar", "description": "Major Jewish/Christian demon of post-biblical literature" },
+      { "id": "mastema", "name": "Mastema", "relationship": "similar", "description": "Demonic figure of the Book of Jubilees, conceptually parallel" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "features": [
+        { "feature": "Two beautiful angelic forms (in Goetia)", "description": "Ars Goetia describes Belial as appearing in the form of two beautiful angels seated in a chariot of fire", "frequency": "common" },
+        { "feature": "King in a fiery chariot", "description": "Iconographic motif from Pseudomonarchia Daemonum (1577) and the Goetia", "frequency": "common" }
+      ],
+      "morphology": "No fixed corporeal form. In biblical and Qumran texts Belial is named without physical description; in early-modern grimoires he is given king-like and angel-like appearances."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Command of legions", "description": "Said in Goetia to command 80 (or in some texts 50) legions of demons", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Granting of dignities and favours", "description": "Goetia: distributes preferments, senatorships, and the favour of friends and foes", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Leading the Sons of Darkness", "description": "In the Dead Sea Scrolls' War Scroll (1QM), Belial leads the eschatological army of darkness against the Sons of Light", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Tempting through 'three nets'", "description": "Damascus Document: snares humans by fornication, wealth, and pollution of the sanctuary", "frequency": "common", "evidence_level": "folklore" }
+    ],
     "behavior": {
       "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "disposition": "aggressive",
+      "social_structure": "pack",
+      "habitat_preference": ["the underworld", "the eschatological 'pit'"],
+      "patterns": [
+        "Embodies lawlessness, wickedness, and idolatry",
+        "Acts as the eschatological adversary of God's elect",
+        "Commands a hierarchy of lesser demons in grimoire tradition"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Originating in the Hebrew Bible and the Second Temple Jewish literature of the southern Levant, especially the Qumran Dead Sea Scrolls. Subsequently a figure of Christian theology and Western esoteric tradition.",
+      "continents": ["Asia", "Europe", "Africa", "Americas"],
+      "countries": ["Israel/Palestine (origin)", "Worldwide in Christian and esoteric demonology"],
+      "regions": ["Southern Levant (origin)", "Qumran community", "Christendom", "Western esoteric tradition"]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Qumran (Dead Sea Scrolls)",
+        "location": {
+          "description": "Caves near Khirbet Qumran on the northwestern shore of the Dead Sea where the Dead Sea Scrolls were found",
+          "country": "Israel/Palestinian Territories",
+          "region": "West Bank / Judean Desert",
+          "coordinates": { "latitude": 31.7411, "longitude": 35.4592 }
+        },
+        "peak_period": "c. 200 BCE – 70 CE",
+        "notes": "Site of the discovery (1947–1956) of texts personifying Belial as the Angel of Darkness"
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "c. 7th century BCE",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Hebrew Bible (Deut 13:13; Judges 19:22) — earliest occurrences as common noun"
+      },
+      "peak_activity_periods": [
+        { "period": "2nd c. BCE – 1st c. CE", "description": "Personification of Belial in Qumran texts (1QM, 1QS, CD) and pseudepigrapha (Ascension of Isaiah, Sibylline Oracles)" },
+        { "period": "16th–17th c.", "description": "Inclusion of Belial as a king of Hell in Pseudomonarchia Daemonum (1577) and the Lesser Key of Solomon" },
+        { "period": "20th–21st c.", "description": "Modern occult and pop-culture usage following LaVey's Satanic Bible (1969)" }
+      ]
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Pre-exilic Hebrew lexicon (worthlessness/wickedness as abstract concept). Personified into a demonic figure during the Second Temple period under apocalyptic and dualistic influences.",
+      "earliest_accounts": "Hebrew Bible (e.g. Deut 13:13, 'sons of Belial'); Second Temple personification in the Dead Sea Scrolls (1QM War Scroll, 1QS Community Rule, CD Damascus Document).",
+      "folklore_connections": "Part of the Second Temple Jewish dualism (Sons of Light vs Sons of Darkness) that also produced Mastema and other adversary figures, and which fed into both early Christian demonology and later Western occultism."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "c. 7th c. BCE", "event": "Belial appears as a common noun for 'worthlessness' / 'wickedness' in the Hebrew Bible (Deut 13:13; Judges 19:22; 1 Sam 2:12; etc.)", "significance": "Lexical origin", "source": "Hebrew Bible" },
+      { "date": "c. 2nd c. BCE", "event": "Qumran texts (War Scroll 1QM, Community Rule 1QS) personify Belial as the Angel of Darkness leading the Sons of Darkness", "significance": "Earliest full personification", "source": "Dead Sea Scrolls (1QM, 1QS)" },
+      { "date": "c. 1st c. BCE – 1st c. CE", "event": "Damascus Document (CD) speaks of the 'three nets of Belial': fornication, wealth, and pollution of the sanctuary", "significance": "Major Qumran demonological motif", "source": "Damascus Document (CD)" },
+      { "date": "c. 56 CE", "event": "Paul, 2 Corinthians 6:15: 'What concord has Christ with Beliar?'", "significance": "Earliest Christian use of the name (in Greek form)", "source": "2 Corinthians 6:15" },
+      { "date": "1382", "event": "Jacobus de Teramo writes Liber Belial / Buch Belial, a literary trial of Christ before God in which Belial accuses on behalf of Hell", "significance": "Earliest sustained literary work on Belial", "source": "Jacobus de Teramo, Liber Belial (1382)" },
+      { "date": "1577", "event": "Johann Weyer's Pseudomonarchia Daemonum lists Belial as a king of Hell commanding 80 legions", "significance": "Brings Belial into the early-modern grimoire tradition", "source": "Weyer, Pseudomonarchia Daemonum (1577)" },
+      { "date": "17th c.", "event": "The Lesser Key of Solomon (Lemegeton) names Belial as the 68th demon of the Ars Goetia, mighty king with two beautiful angelic forms", "significance": "Standardizes early-modern occult image", "source": "Lemegeton (Ars Goetia)" },
+      { "date": "1969", "event": "Anton LaVey's The Satanic Bible names Belial one of the Four Crown Princes of Hell, with the Book of Belial as its third book", "significance": "20th-century re-anchoring in modern Satanism", "source": "LaVey, A. (1969), The Satanic Bible" }
+    ],
+    "modern_era": "Belial remains a major figure in academic Second Temple Judaism scholarship and in modern Western esoteric and Satanic traditions, and is frequently invoked in horror and fantasy media."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
@@ -92,35 +156,143 @@
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "belial-evidence-war-scroll",
+        "type": "ancient manuscript",
+        "name": "War Scroll (1QM)",
+        "date": "c. 1st c. BCE",
+        "description": "Qumran sectarian text describing the eschatological war between the Sons of Light and the Sons of Darkness, the latter led by Belial.",
+        "status": "verified",
+        "analysis": "One of the most important pre-Christian texts personifying Belial.",
+        "source": "Dead Sea Scrolls, 1QM"
+      },
+      {
+        "id": "belial-evidence-community-rule",
+        "type": "ancient manuscript",
+        "name": "Community Rule (1QS)",
+        "date": "c. 100 BCE",
+        "description": "Qumran rule text contrasting the Prince of Light with the Angel of Darkness (identified with Belial).",
+        "status": "verified",
+        "analysis": "Foundational dualist statement of Qumran theology.",
+        "source": "Dead Sea Scrolls, 1QS"
+      },
+      {
+        "id": "belial-evidence-damascus-document",
+        "type": "ancient manuscript",
+        "name": "Damascus Document (CD)",
+        "date": "c. 1st c. BCE",
+        "description": "Sectarian rule text containing the 'three nets of Belial' passage.",
+        "status": "verified",
+        "analysis": "A core source for Belial's role as tempter.",
+        "source": "Cairo Genizah / Qumran (CD)"
+      },
+      {
+        "id": "belial-evidence-goetia",
+        "type": "grimoire",
+        "name": "Lesser Key of Solomon (Ars Goetia)",
+        "date": "17th c.",
+        "description": "Anonymous early-modern grimoire listing Belial as the 68th demon.",
+        "status": "verified",
+        "analysis": "Single most influential early-modern source for Belial's modern occult image.",
+        "source": "Lemegeton Clavicula Salomonis"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "paranormal": [
+      {
+        "name": "Personified evil / Angel of Darkness",
+        "description": "Religious tradition holds that Belial is a real spiritual being, the chief of evil powers in opposition to God, often equated with or paired against Satan.",
+        "proponents": ["Qumran community", "Patristic and medieval Christian writers", "Modern occultists including Anton LaVey"],
+        "evidence_cited": ["Qumran texts", "2 Corinthians 6:15", "Goetia"]
+      }
+    ],
+    "scientific": [
+      {
+        "name": "Lexical-to-personification trajectory",
+        "description": "Modern biblical scholarship traces a clear trajectory from a Hebrew abstract noun for 'worthlessness' to a fully personified demonic figure under the apocalyptic dualism of the Second Temple period.",
+        "proponents": ["Hermann Lichtenberger", "John J. Collins", "Florentino García Martínez", "Gideon Bohak"],
+        "evidence_cited": ["Comparative analysis of Belial occurrences across Hebrew Bible and Qumran corpora", "Parallel personification of other abstract concepts (Mastema, Sin) in apocalyptic literature"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Literary and theological construct",
+        "description": "Belial is a literary and theological figure with no zoological or empirical referent; its 'reality' is the reality of religious imagination and ritual usage.",
+        "proponents": ["Mainstream religious-studies and folklorists"],
+        "evidence_cited": ["Continuous textual transmission and reinterpretation across millennia"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Second Temple Jewish demonology (Qumran, pseudepigrapha)",
+        "Christian demonology",
+        "Western esoteric / grimoire tradition (Goetia, Lemegeton)",
+        "Modern Satanic / Left-Hand-Path traditions"
+      ],
+      "stories": [
+        "Belial's accusation in the Liber Belial (1382)",
+        "Belial as adversary in the War Scroll (1QM)"
+      ],
+      "beliefs": "Across traditions, Belial signifies wickedness so absolute that it is named: from a label for human scoundrels to the principle of cosmic darkness itself."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
-      "games": [],
-      "other": []
+      "literature": [
+        "Jacobus de Teramo, Liber Belial (1382)",
+        "John Milton, Paradise Lost (1667) — Belial as a fallen angel of fluent and false eloquence",
+        "Anton LaVey, The Satanic Bible (1969) — Book of Belial",
+        "Frank Peretti, Piercing the Darkness (1989) — features demon named Belial",
+        "Diablo II (Blizzard, 2000) and Diablo III (2012) — Belial as Lord of Lies"
+      ],
+      "film_tv": [
+        "Basket Case film series (Frank Henenlotter, 1982/1990/1992) — character named Belial",
+        "Jeepers Creepers franchise — references"
+      ],
+      "games": [
+        "Diablo III (Blizzard, 2012) — Belial is the second of the Lesser Evils",
+        "Shin Megami Tensei series (Atlus)",
+        "Helltaker (2020) — character"
+      ],
+      "music": [
+        "Mercyful Fate, 'Burning the Cross' (1982) — references",
+        "Dimmu Borgir and various extreme metal acts"
+      ],
+      "other": [
+        "Sigil of Belial in Goetic occult practice"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
+    "researchers": [
+      { "name": "Hermann Lichtenberger", "affiliation": "University of Tübingen", "contribution": "Major scholarship on demonology in Second Temple Judaism, including Belial", "period": "1980s–present" },
+      { "name": "John J. Collins", "affiliation": "Yale Divinity School", "contribution": "Apocalyptic literature and Qumran demonology", "period": "1970s–present" },
+      { "name": "Gideon Bohak", "affiliation": "Tel Aviv University", "contribution": "Ancient Jewish magic and demonology", "period": "1990s–present" }
+    ],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "Active in Second Temple studies, Qumran scholarship, and the academic study of Western esotericism."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "wiki-belial", "type": "website", "title": "Belial", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Belial", "accessed": "2026-05-07" },
+    { "id": "ddd-1999-belial", "type": "book", "title": "Dictionary of Deities and Demons in the Bible (DDD), entry 'Belial'", "authors": ["Karel van der Toorn", "Bob Becking", "Pieter W. van der Horst (eds.)"], "publication": "Brill / Eerdmans (2nd ed.)", "date": "1999", "isbn": "978-0802824912" },
+    { "id": "war-scroll-1qm", "type": "archive", "title": "The War Scroll (1QM)", "publication": "Qumran Cave 1", "date": "c. 1st c. BCE" },
+    { "id": "community-rule-1qs", "type": "archive", "title": "The Community Rule (1QS)", "publication": "Qumran Cave 1", "date": "c. 100 BCE" },
+    { "id": "damascus-document", "type": "archive", "title": "The Damascus Document (CD)", "publication": "Cairo Genizah / Qumran", "date": "c. 1st c. BCE" },
+    { "id": "weyer-1577", "type": "book", "title": "Pseudomonarchia Daemonum", "authors": ["Johann Weyer"], "date": "1577" },
+    { "id": "goetia-mathers", "type": "book", "title": "The Lesser Key of Solomon (Ars Goetia)", "authors": ["S. L. MacGregor Mathers (ed.)", "Aleister Crowley (ed.)"], "publication": "Society for the Propagation of Religious Truth", "date": "1904 (modern ed.)" },
+    { "id": "lavey-1969", "type": "book", "title": "The Satanic Bible", "authors": ["Anton Szandor LaVey"], "publication": "Avon Books", "date": "1969", "isbn": "978-0380015399" }
+  ]
 }

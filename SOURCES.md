@@ -1,36 +1,23 @@
-# Belial - Source Documentation
+# Sources & References — Belial
 
-## Overview
+Bibliography compiled from `api.json`. To add a source, edit `api.json` and regenerate.
 
-This document provides comprehensive source documentation for Belial. The entry includes 62+ sources from academic, historical, cultural, and research contexts.
+## Books
 
-## Source Categories
+- Karel van der Toorn, Bob Becking, Pieter W. van der Horst (eds.). (1999). *Dictionary of Deities and Demons in the Bible (DDD), entry 'Belial'*. Brill / Eerdmans (2nd ed.). ISBN: 978-0802824912
+- Johann Weyer. (1577). *Pseudomonarchia Daemonum*
+- S. L. MacGregor Mathers (ed.), Aleister Crowley (ed.). (1904 (modern ed.)). *The Lesser Key of Solomon (Ars Goetia)*. Society for the Propagation of Religious Truth
+- Anton Szandor LaVey. (1969). *The Satanic Bible*. Avon Books. ISBN: 978-0380015399
 
-### Primary Sources
-- Original texts and historical documents
-- Religious texts and manuscripts
-- Cultural repositories and oral traditions
+## Archives & Records
 
-### Academic Sources
-- Peer-reviewed research
-- University press publications
-- Scholarly monographs
+- (c. 1st c. BCE). *The War Scroll (1QM)*. Qumran Cave 1
+- (c. 100 BCE). *The Community Rule (1QS)*. Qumran Cave 1
+- (c. 1st c. BCE). *The Damascus Document (CD)*. Cairo Genizah / Qumran
 
-### Cultural Resources
-- Indigenous knowledge keepers
-- Cultural organizations
-- Community documentation
+## Websites
 
-### Contemporary Research
-- Modern investigations
-- Digital archives
-- Ongoing scholarly work
-
-## Full Bibliography
-
-[Detailed sources listed in main README.md file]
+- *Belial*. Wikipedia. <https://en.wikipedia.org/wiki/Belial>
 
 ---
-
-*Last Updated: 2026-01-14*  
-*Version: 1.0.0*
+_Auto-generated from `api.json`._
